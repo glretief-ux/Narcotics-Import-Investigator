@@ -3,6 +3,7 @@
 A guide and case tool for law enforcement officers investigating the illegal importation of narcotics, from detection to court.
 
 - Ten stages, each with method, checklist, evidence and common mistakes
+- Controlled deliveries, local and international
 - Proof matrix for the elements of the offence
 - Statement writing rules, examples, builder and wording check
 - Exhibit register with chain of custody gap warnings and CSV export
