@@ -5,6 +5,7 @@ A guide and case tool for law enforcement officers investigating the illegal imp
 - Ten stages, each with method, checklist, evidence and common mistakes
 - Controlled deliveries, local and international
 - Interception of communications (RICA)
+- Destruction and disposal of exhibits
 - Proof matrix for the elements of the offence
 - Statement writing rules, examples, builder and wording check
 - Exhibit register with chain of custody gap warnings and CSV export
