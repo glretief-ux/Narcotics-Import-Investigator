@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Narcotics Import Investigator</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><img src="logo.png" alt="AIRCOP and Container Control Programme"><div><h1>Narcotics Import Investigator</h1><p>Illegal importation of narcotics: from detection to court</p></div></header>
+<nav id="tabs" role="tablist"></nav>
+<main>
+ <div class="warn">Training and guidance aid only. Your national law, prosecutor and standing orders always take priority. Everything you type stays in this browser on this device.</div>
+ <section id="s-road" data-title="Roadmap">
+  <h2>Investigation roadmap</h2>
+  <label>Case reference <input id="caseRef" data-keep placeholder="e.g. APT-2026-0142"></label>
+  <label>Country / jurisdiction <input id="juris" data-keep placeholder="Your country"></label>
+  <label>National offence and powers (section numbers) <textarea id="law" data-keep rows="3"></textarea></label>
+  <div id="overall"></div><div id="road" class="grid"></div>
+  <div class="bar"><button id="expCase">Export case file</button><label class="btn">Import case file<input id="impCase" type="file" accept=".json" hidden></label><button id="clr" class="alt">Clear this case</button></div>
+ </section>
+ <section id="s-stages" data-title="Stages"><h2>Stage-by-stage guide</h2><div id="stages"></div></section>
+ <section id="s-proof" data-title="Proof matrix"><h2>What you must prove</h2><p>Check each element against your own legislation. Note the evidence you hold.</p><div id="matrix"></div></section>
+ <section id="s-statement" data-title="Statements">
+  <h2>How to write a statement</h2>
+  <div class="card"><h3>Ten rules</h3><ol>
+   <li>Write as soon as possible, from your own contemporaneous notes.</li><li>First person, your own words, only what you saw, heard and did.</li><li>Time order, with date, time (24-hour) and exact place.</li><li>One event per numbered paragraph.</li><li>Identify people fully the first time and say how you know who they are.</li><li>Record important words exactly, in quotation marks.</li><li>Facts, not conclusions: describe what you observed.</li><li>Give every exhibit its number and seal number, and say who received it.</li><li>Never copy another officer's statement.</li><li>Read it through, correct and initial changes, sign and date as your law requires. Add a later supplementary statement rather than altering a signed one.</li></ol></div>
+  <div class="card"><h3>Weak and strong wording</h3><table><tr><th>Weak</th><th>Strong</th></tr>
+   <tr><td>The suspect was acting nervously.</td><td>I saw that his hands were shaking and he looked towards the exit three times.</td></tr>
+   <tr><td>I found drugs in the container.</td><td>At 10:42 I found 12 rectangular packages wrapped in brown tape behind carton 17.</td></tr>
+   <tr><td>It tested positive for cocaine.</td><td>The field test on package 1 gave a presumptive positive reaction for cocaine.</td></tr>
+   <tr><td>The exhibits were booked in.</td><td>At 14:05 I handed exhibit AB1, seal PA004512, intact, to Officer C. Dlamini.</td></tr></table></div>
+  <div class="card"><h3>Statement builder</h3>
+   <label>Statement type <select id="stType"></select></label><ul id="stPoints"></ul>
+   <div class="grid">
+   <label>Full name <input data-st="name"></label><label>Rank and number <input data-st="rank"></label>
+   <label>Unit and station <input data-st="unit"></label><label>Years of service and relevant training <input data-st="exp"></label>
+   <label>Date of events <input type="date" data-st="date"></label><label>Time (24h) <input type="time" data-st="time"></label>
+   <label>Place <input data-st="place"></label><label>Statement language <input data-st="lang" value="English"></label></div>
+   <label>1. Duty and legal power <textarea rows="3" data-st="duty" placeholder="I was on duty at ... performing ... In terms of ..."></textarea></label>
+   <label>2. What happened, one event per line <textarea rows="9" data-st="events" placeholder="At 10:15 I ..."></textarea></label>
+   <label>3. Exhibits, one per line <textarea rows="4" data-st="exhibits" placeholder="AB1 - 12 packages, seal PA004512, handed to ... at ..."></textarea></label>
+   <label>Declaration (replace with the wording your law requires) <textarea rows="3" data-st="decl">I confirm that this statement is true to the best of my knowledge and belief.</textarea></label>
+   <div class="bar"><button id="stBuild">Build statement</button><button id="stCheck" class="alt">Check wording</button><button id="stPrint" class="alt">Print / save PDF</button></div>
+   <div id="stIssues"></div><pre id="stOut" contenteditable="true"></pre></div>
+ </section>
+ <section id="s-exhibits" data-title="Exhibits">
+  <h2>Exhibit register and chain of custody</h2>
+  <div class="card grid"><label>Exhibit no <input id="xNo"></label><label>Description <input id="xDesc"></label><label>Seal no <input id="xSeal"></label><label>Gross weight <input id="xW"></label><label>Where found <input id="xWhere"></label><label>Seized by <input id="xBy"></label><label>Date and time <input type="datetime-local" id="xAt"></label><button id="xAdd">Add exhibit</button></div>
+  <div class="card grid"><h3>Record a hand-over</h3><label>Exhibit <select id="mEx"></select></label><label>From <input id="mFrom"></label><label>To <input id="mTo"></label><label>Date and time <input type="datetime-local" id="mAt"></label><label>Purpose <input id="mWhy"></label><label>Seal condition / new seal <input id="mSeal"></label><button id="mAdd">Add hand-over</button></div>
+  <div id="xMsg" role="status"></div><div id="xList"></div>
+  <div class="bar"><button id="xCsv">Download CSV</button><button id="xPrint" class="alt">Print</button></div>
+ </section>
+ <section id="s-time" data-title="Timeline"><h2>Case timeline</h2><div class="card grid"><label>Date and time <input type="datetime-local" id="tAt"></label><label>Event <input id="tWhat"></label><label>Source (statement, log, record) <input id="tSrc"></label><button id="tAdd">Add event</button></div><div id="tList"></div></section>
+ <section id="s-templates" data-title="Templates"><h2>Templates</h2><label>Choose <select id="tpl"></select></label><textarea id="tplText" rows="22"></textarea><div class="bar"><button id="tplCopy">Copy</button><button id="tplDl" class="alt">Download .txt</button></div></section>
+ <section id="s-refs" data-title="References"><h2>International references</h2><div id="refs"></div><p>Add your national Acts, rules of evidence, disclosure rules and standing orders on the Roadmap tab.</p></section>
+</main>
+<footer>Do not store classified or live operational data on unmanaged devices.</footer>
+<script src="content.js"></script><script src="app.js"></script>
+<script src="byte-config.js"></script><script src="byte.js"></script>
+</body></html>

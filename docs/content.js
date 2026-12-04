@@ -1,0 +1,88 @@
+/* All guide text lives here. Edit freely to match your national law and standing orders. */
+window.STAGES=[
+{id:'detect',t:'Detection and risk targeting',aim:'Select the right consignment or traveller on lawful, recorded grounds.',
+ how:['Review pre-arrival data: manifest, bill of lading or air waybill, advance passenger information, declaration.','Compare indicators in combination. One indicator alone is rarely enough.','Check intelligence and database history for consignee, shipper, agent, traveller and conveyance.','Select non-intrusive inspection first (scanner, detector dog, trace detection), then physical examination.','Record why the target was selected, by whom and when. Protect sources in that record.'],
+ check:['Selection grounds written down before examination','Legal power to stop and examine identified','Database and intelligence checks logged','Scan images and dog indications saved','Officer safety and drug-exposure risk assessed'],
+ evidence:['Manifest, declaration, transport documents','Risk profile or alert reference','Scanner images and analyst note','Dog handler record'],
+ pitfalls:['Grounds reconstructed after the find','Selection based on nationality, ethnicity or appearance','Overwriting original system data']},
+{id:'find',t:'First response, search and discovery',aim:'Secure people and the scene, then find and document without contaminating.',
+ how:['Make safe: separate persons, control access, use gloves and respiratory protection. Treat unknown powder as potentially potent.','Start a scene log: names, times in and out, actions.','Photograph and video before touching: conveyance, seals, container number, then each step of opening.','Search systematically with two officers; one searches, one records.','Where the law requires, have the person concerned or an independent witness present.','When something is found, stop, photograph in place with scale, record who found it and when.'],
+ check:['Scene log opened','Seal numbers recorded before breaking','Photographs before, during and after','Finder, time and exact position recorded','Medical help and naloxone available'],
+ evidence:['Scene log','Photographs and video (keep original files)','Sketch plan with measurements','Original seals and packaging'],
+ pitfalls:['Cutting packages before photographing','Handling packaging without gloves and losing fingerprints or DNA','Several officers handling the same item']},
+{id:'test',t:'Presumptive test, weighing and sampling',aim:'Get a lawful, repeatable first indication and preserve material for the laboratory.',
+ how:['A field test is presumptive only. Never describe it as proof of identity.','Test only if trained and permitted; use ventilation. Do not field test where a synthetic opioid risk makes opening unsafe.','Record kit type, lot number, expiry, result and officer.','Weigh on a calibrated scale: record gross weight, and net weight where lawful. Note scale serial and calibration date.','Number every package before removing anything.','Sample according to your laboratory instructions (see UNODC ST/NAR/38, Guidelines on Representative Drug Sampling).'],
+ check:['Package count agreed by two officers','Gross weight recorded with scale details','Test kit lot and result recorded','Samples numbered and sealed','Bulk resealed and sealed numbers recorded'],
+ evidence:['Weighing record','Field test record and photograph of reaction','Sample list linked to package numbers'],
+ pitfalls:['Writing "tested positive for cocaine" instead of "gave a presumptive positive for cocaine"','Net weight estimated','Mixing material between packages']},
+{id:'exhibit',t:'Seizure, exhibits and chain of custody',aim:'Show that the item in court is the item found, unchanged or with every change explained.',
+ how:['Give each item a unique exhibit number (for example officer initials plus sequence).','Seal in tamper-evident bags; sign across the seal; record seal number.','Issue a seizure notice or receipt as your law requires.','Record every hand-over: from, to, date, time, purpose, seal condition.','Lodge in the exhibit store promptly and record the register number.','Package fingerprints, DNA, documents and devices separately from the drugs.'],
+ check:['Every item has a unique number','Every seal number recorded','No unexplained time gap in custody','Seizure receipt issued','Exhibit store entry made'],
+ evidence:['Exhibit register','Chain of custody form','Seizure notice','Store register entry'],
+ pitfalls:['Item left in a vehicle or office without record','Same exhibit number used twice','Resealing without recording old and new seal numbers']},
+{id:'arrest',t:'Arrest, rights and suspect interview',aim:'Act lawfully and obtain a fair, reliable account.',
+ how:['Arrest only on the grounds and power your law provides. Record time, place, grounds and words used.','Inform of the reason and rights in a language the person understands: silence, lawyer, interpreter.','Offer consular notification to foreign nationals (Vienna Convention on Consular Relations, art. 36).','Record unsolicited comments exactly, with time; ask the person to sign if your law allows.','Plan the interview: points to prove, possible defences, exhibits to show, order of topics.','Use a non-coercive, information-gathering method (PEACE: Preparation, Engage, Account, Closure, Evaluate). Record audio or video.','Start with open questions, get the full account, lock in detail, then put inconsistencies and evidence.'],
+ check:['Grounds of arrest recorded','Rights explained and acknowledged','Lawyer and interpreter requests acted on','Welfare and medical check (including internal concealment risk)','Interview recorded and sealed'],
+ evidence:['Arrest record','Rights notice','Interview recording and transcript','Custody record'],
+ pitfalls:['Questioning before rights are given','Promises, threats or oppressive length','Friend or colleague used as interpreter','Suspected internal concealment not sent to hospital immediately']},
+{id:'invest',t:'Follow-up investigation',aim:'Prove who organised the import, who knew, and who benefits.',
+ how:['Open an investigation plan with lines of enquiry, owner and date for each.','Trace documents: order, booking, payment, insurance, agent instructions, delivery address.','Verify companies and persons: registration, address visit, history of similar imports.','Obtain warrants or production orders for phones, accounts, premises and records.','Have devices imaged by a qualified examiner. Isolate phones from networks; do not browse them.','Consider fingerprints and DNA on inner wrapping and documents.','Consider a controlled delivery only with written authority from the competent authority (1988 Convention, art. 11).','Run a parallel financial investigation: assets, payments, laundering, confiscation (art. 5).'],
+ check:['Investigation plan written and reviewed','Authorisations on file before each intrusive step','Witness statements obtained','Digital forensic request submitted','Financial investigator engaged'],
+ evidence:['Transport and commercial records','Subscriber and call data','Forensic download reports','Bank and company records','CCTV and port or airport access logs'],
+ pitfalls:['CCTV overwritten before it is requested','Stopping at the courier','Intrusive measures without authority']},
+{id:'lab',t:'Laboratory analysis and expert evidence',aim:'Confirm identity, quantity and, where needed, purity.',
+ how:['Submit with a written request stating the questions: substance, controlled status, net weight, purity, linkage between packages.','Deliver sealed; get a signed receipt with seal numbers.','Ask for the certificate or expert report in the form your court accepts.','Check that numbers, weights and dates in the report match your records. Resolve differences in writing.','Arrange return, retention or authorised destruction with samples retained as the law requires.'],
+ check:['Submission form complete','Receipt with seal numbers obtained','Report received and cross-checked','Expert availability for trial confirmed'],
+ evidence:['Submission and receipt','Analysis certificate','Destruction authority and record'],
+ pitfalls:['Weight differences left unexplained','Destruction before authority or disclosure requirements are met']},
+{id:'cooperate',t:'International cooperation',aim:'Turn information from abroad into usable evidence.',
+ how:['Separate intelligence from evidence. Police-to-police and customs-to-customs information may not be usable in court.','Use mutual legal assistance for evidence (1988 Convention art. 7; UNTOC art. 18).','Send urgent preservation requests for digital data early.','Use your national central bureaus and liaison officers: INTERPOL, WCO RILO network, regional bodies.','Respect handling conditions on every item received.'],
+ check:['Spontaneous information sent where permitted','Preservation requests sent','MLA request drafted with prosecutor','Handling codes respected'],
+ evidence:['Request and reply log','MLA material with certification','Certified translations'],
+ pitfalls:['Putting restricted intelligence in the court file','MLA requested too late for trial']},
+{id:'file',t:'Case file and charging',aim:'Give the prosecutor a complete, indexed and honest file.',
+ how:['Consult the prosecutor early.','Complete the proof matrix: every element matched to admissible evidence.','Index the file: summary, charges, witness statements, exhibits list, expert reports, interview, custody records.','List unused and potentially exculpatory material and handle disclosure as your law requires.','Write a short neutral case summary with a timeline.'],
+ check:['All elements covered in proof matrix','Every exhibit produced by a named witness','All statements signed and dated','Disclosure schedule complete','Foreign-language material translated'],
+ evidence:['Case summary and timeline','Witness list','Exhibit list','Disclosure schedule'],
+ pitfalls:['Exhibits nobody formally produces','Helpful-to-defence material left out']},
+{id:'court',t:'Court preparation and testimony',aim:'Give accurate, calm, impartial evidence.',
+ how:['Re-read your own statement and original notes. Do not rehearse evidence with other witnesses.','Confirm exhibits can be brought to court with intact custody records.','Take the oath, address answers to the bench, speak slowly.','Answer only the question asked. Say "I do not know" or "I do not remember" when true.','Ask permission before refreshing memory from notes.','Concede fair points; correct your own mistakes at once.','Do not argue with counsel or give opinions outside your expertise.'],
+ check:['Statement and notes reviewed','Exhibits and custody forms located','Prosecutor pre-trial meeting held','Witnesses warned of dates'],
+ evidence:['Original notebook','Exhibits','Custody and store registers'],
+ pitfalls:['Guessing','Advocating for a conviction','Discussing evidence outside court while still under oath']}
+];
+window.MATRIX=[
+['Substance is a controlled drug','Laboratory certificate or expert evidence; link by exhibit and seal numbers','Field test only; broken custody'],
+['Quantity','Calibrated weighing record; laboratory net weight','Gross and net confused'],
+['Importation occurred','Transport documents, arrival data, declaration, witness on arrival and unloading','No proof of foreign origin or crossing'],
+['Accused is linked to the goods','Possession, ownership, booking, payment, delivery arrangements, fingerprints, DNA, device data','Link rests on a name on a document only'],
+['Knowledge and intent','Inferred from objective circumstances (1988 Convention art. 3(3)): concealment, false documents, payments, messages, inconsistent accounts','Innocent-courier or blind-mule defence not tested'],
+['Without lawful authority','Statement or certificate from the licensing authority that no permit was held','Assumed, not proved'],
+['Procedure was lawful','Grounds, warrants, authorisations, rights records, interview recording','Authority obtained after the act'],
+['Continuity','Statements from every person who handled exhibits, plus registers','Missing hand-over']
+];
+window.TYPES={
+ seize:{t:'Seizing officer',p:['Your lawful power and why you examined the consignment or person','What you saw and did, in time order, including seal numbers','Exactly where and how the item was found','Package count, weight and field test (presumptive only)','Exhibit numbers, sealing and who you handed each item to']},
+ arrest:{t:'Arresting officer',p:['Grounds for arrest and what you knew at that moment','Time, place and words used','Rights given, language used, replies recorded word for word','Any force used and any injury','Hand-over to custody officer']},
+ custody:{t:'Continuity / exhibit officer',p:['Date and time you received each exhibit and from whom','Exhibit and seal numbers and seal condition','Where it was kept and who had access','Date, time and person you handed it to','That you did not open or alter it, or exactly what you did']},
+ handler:{t:'Dog handler or scanner analyst',p:['Training, qualification and current certification','Task given and conditions','What the dog did or what the image showed, factually','Limits of the method','Who you informed and when']},
+ civilian:{t:'Civilian witness (agent, driver, warehouse staff)',p:['Occupation and role','Documents received, from whom and how','What they personally saw, heard and did','How they know any person named and how they recognise them','Documents produced as exhibits']},
+ expert:{t:'Expert / analyst outline',p:['Qualifications and experience','Items received with seal numbers','Methods used and their accreditation','Results and their limits','Items returned or retained']}
+};
+window.TEMPLATES={
+ 'Investigation plan':'CASE REFERENCE:\nSIO / LEAD:\nDATE OPENED:\n\nSUMMARY OF WHAT IS KNOWN:\n\nOFFENCES AND ELEMENTS TO PROVE:\n\nLINES OF ENQUIRY (action | owner | due | result):\n1.\n2.\n\nAUTHORITIES REQUIRED:\n\nRISKS (officer safety, flight, loss of data, source protection):\n\nPOSSIBLE DEFENCES AND HOW TO TEST THEM:\n\nREVIEW DATE:',
+ 'Seizure record':'CASE REFERENCE:\nDATE AND TIME:\nPLACE:\nLEGAL POWER:\nPERSON / CONSIGNEE:\nCONVEYANCE / CONTAINER / AWB:\nSEAL NUMBERS FOUND:\nSEARCHING OFFICER:\nRECORDING OFFICER:\nWITNESSES PRESENT:\n\nITEMS (exhibit no | description | where found | gross weight | new seal no):\n\nPRESUMPTIVE TEST (kit, lot, expiry, result):\n\nSignatures:',
+ 'Interview plan':'CASE REFERENCE:\nSUSPECT:\nINTERVIEWERS:\nINTERPRETER:\nLAWYER:\n\nOBJECTIVES / POINTS TO PROVE:\n\nTOPICS IN ORDER (background, travel or order, knowledge of goods, documents, money, phones, other persons):\n\nOPEN QUESTIONS:\n- Tell me everything about how this shipment or journey came about.\n- Describe what happened from ... to ...\n- Explain your connection with ...\n\nEXHIBITS TO PUT, AND WHEN:\n\nLIKELY DEFENCES AND QUESTIONS THAT TEST THEM:\n\nWELFARE AND BREAK TIMES:',
+ 'Laboratory submission':'CASE REFERENCE:\nOFFICER AND CONTACT:\nCOURT DATE (if known):\n\nITEMS (exhibit no | seal no | description | gross weight):\n\nQUESTIONS:\n1. Identify any controlled substance.\n2. State net weight.\n3. State purity, if required.\n4. Compare packages, if required.\n\nHAZARDS:\n\nDELIVERED BY / DATE / TIME:\nRECEIVED BY / SEAL CONDITION:',
+ 'Prosecution file index':'1. Case summary and timeline\n2. Charge sheet\n3. Proof matrix\n4. Witness list and statements\n5. Exhibit list and chain of custody\n6. Laboratory and expert reports\n7. Arrest, rights and custody records\n8. Interview recordings and transcripts\n9. Authorisations and warrants\n10. Digital and financial reports\n11. Foreign evidence and translations\n12. Disclosure schedule'
+};
+window.REFS=[
+['Single Convention on Narcotic Drugs, 1961, as amended','Defines and schedules narcotic drugs.'],
+['Convention on Psychotropic Substances, 1971','Defines and schedules psychotropic substances.'],
+['UN Convention against Illicit Traffic, 1988','Art. 3 offences, art. 5 confiscation, art. 6 extradition, art. 7 mutual legal assistance, art. 11 controlled delivery, art. 12 precursors.'],
+['UN Convention against Transnational Organized Crime','Art. 18 mutual legal assistance, art. 20 special investigative techniques.'],
+['Vienna Convention on Consular Relations','Art. 36 consular notification.'],
+['International Covenant on Civil and Political Rights','Arts. 9 and 14: liberty and fair trial.'],
+['UNODC ST/NAR/38','Guidelines on Representative Drug Sampling.'],
+['UNODC ST/NAR/13/Rev.1','Rapid testing methods of drugs of abuse (field testing manual).']
+];
