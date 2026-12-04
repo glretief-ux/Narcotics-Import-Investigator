@@ -3,6 +3,7 @@ window.BYTE_CONFIG={name:'Narcotics Import Investigator',noun:'tool',
  note:'I\'m not a live AI. I answer from a built-in list of questions. Always follow your national law and your prosecutor.',
  starters:[['Where do I start?','where do i start'],['How do I write a statement?','statement'],['Chain of custody?','chain of custody'],['How do I prove knowledge?','prove knowledge'],['Court preparation?','court']],
  faqs:[
+ {k:['interception','intercept','rica','phone records','wiretap','cell records'],a:'<p>The <b>Interception</b> tab covers RICA directions, archived data, evidence use and a checklist. Lawful authority comes first.</p>',go:[{label:'Open interception',click:'#tab-int'}]},
  {k:['controlled delivery','controlled deliveries','252a','undercover'],a:'<p>The <b>Controlled deliveries</b> tab covers local and international deliveries, legal basis, checklists and court issues. Written authority comes first.</p>',go:[{label:'Open controlled deliveries',click:'#tab-cd'}]},
  {k:['saps 13','section 212','evidence handling','evidence rules','exhibit rules','national instruction','destroy drugs'],a:'<p>The <b>SA evidence rules</b> tab covers SAPS exhibit registers, drug-specific rules, section 212 affidavits and disposal.</p>',go:[{label:'Open SA evidence rules',click:'#tab-zaev'}]},
  {k:['south africa','south african','saps','police act','legislation','act 140','drugs act','law'],a:'<p>The <b>SA law</b> tab lists the SAPS Act, the drug Acts and related legislation. Always check the current text.</p>',go:[{label:'Open SA law',click:'#tab-za'}]},
