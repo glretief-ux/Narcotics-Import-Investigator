@@ -86,3 +86,35 @@ window.REFS=[
 ['UNODC ST/NAR/38','Guidelines on Representative Drug Sampling.'],
 ['UNODC ST/NAR/13/Rev.1','Rapid testing methods of drugs of abuse (field testing manual).']
 ];
+window.ZALAW=[
+['Police powers',[
+['South African Police Service Act 68 of 1995',['s 13: powers, duties and functions of members.','s 13(6): search without warrant for border control, within 10 km or any reasonable distance of a border or territorial waters, and at airports.','s 13(7): cordon and search under written authorisation. s 13(7)(c) was declared unconstitutional (confirmed by the Constitutional Court, [2021] ZACC 37).','s 13(8): roadblocks and checkpoints under written authorisation.','An amendment Bill (B18-2026) was introduced in 2026; check its status.'],'https://www.gov.za/documents/south-african-police-service-act'],
+['Criminal Procedure Act 51 of 1977',['Search and seizure (ss 19 to 36), arrest (ss 39 to 53), traps and undercover operations (s 252A), documentary and expert evidence (ss 212 and 236).']]
+]],
+['Narcotics legislation',[
+['Drugs and Drug Trafficking Act 140 of 1992',['"Deal in" (s 1) includes any act connected with importation, transshipment and exportation.','s 3: scheduled (precursor) substances. s 4: use and possession. s 5: dealing. s 13: offences. s 17: penalties.','s 11: police powers. s 11(1)(a) and (g) were declared invalid (Minister of Police v Kunjana, 2016). Do not rely on them.','s 18: sample presumption.','s 20: possession presumption is invalid (S v Mello, 1998).','s 21: do not rely on a dealing presumption without checking it. Several have been struck down, including s 21(1)(a)(i) and s 21(1)(c).'],'https://www.saflii.org/za/legis/consol_act/dadta1992240/'],
+['Drugs and Drug Trafficking Amendment Act 14 of 2022',['Repealed s 63 and replaced Schedules 1 and 2, in force 14 December 2022.','Background: Smit v Minister of Justice [2020] ZACC 29. Check which schedule applied on the offence date.'],'https://www.saflii.org/za/legis/num_act/dadtaa14o2022339.pdf'],
+['Medicines and Related Substances Act 101 of 1965',['Controls scheduled substances, including permits to import or export specified Schedule 5 to 8 substances (administered by SAHPRA).'],'https://www.sahpra.org.za/wp-content/uploads/2020/01/0e4f517c5.01_Import_and_Export_May03_v1_1.pdf'],
+['Cannabis for Private Purposes Act 7 of 2024',['Assented to in May 2024. Reported as not yet commenced as of September 2026; check for a proclamation.','Draft regulations were published for comment in February 2026.','The 2018 Constitutional Court ruling protects private adult use and cultivation. It does not permit dealing or importation.'],'https://www.justice.gov.za/m_statements/2026/20260203-CannabisDraftRegulations-Min.html'],
+['Criminal Law Amendment Act 105 of 1997',['Minimum sentences for certain serious drug dealing offences (s 51 and Schedule 2).']],
+['Prevention of and Treatment for Substance Abuse Act 70 of 2008',['Treatment and prevention framework.']]
+]],
+['Customs and border',[
+['Customs and Excise Act 91 of 1964',['s 113: prohibitions and restrictions on imports. Also use the customs search, detention and seizure powers and penalty provisions.','SARS administers customs.'],'https://www.sars.gov.za/customs-and-excise/legislative-framework/'],
+['Customs Control Act 31 of 2014',['Not yet in operation; commencement is by later date or proclamation.'],'https://www.sars.gov.za/legal-counsel/primary-legislation/acts-administered-by-the-commissioner/'],
+['Border Management Authority Act 2 of 2020',['Border law enforcement powers, including search and seizure (see s 19). Customs functions remain with SARS.'],'https://www.bma.gov.za/?page_id=11186']
+]],
+['Investigation, money and evidence',[
+['Prevention of Organised Crime Act 121 of 1998',['Racketeering, money laundering, criminal gang offences, confiscation and forfeiture.']],
+['Financial Intelligence Centre Act 38 of 2001',['Reporting duties and financial intelligence.']],
+['Regulation of Interception of Communications Act 70 of 2002 (RICA)',['Interception and communication-related information. Check the later amendments.']],
+['Cybercrimes Act 19 of 2020',['Search, access and seizure of computer data; preservation of evidence.']],
+['Electronic Communications and Transactions Act 25 of 2002',['s 15: admissibility and weight of data messages.']],
+['Law of Evidence Amendment Act 45 of 1988',['s 3: hearsay evidence.']],
+['Justices of the Peace and Commissioners of Oaths Act 16 of 1963',['Administering the oath or affirmation on statements; follow its regulations.']],
+['International Co-operation in Criminal Matters Act 75 of 1996',['Mutual legal assistance.']],
+['Extradition Act 67 of 1962',['Surrender of wanted persons.']],
+['Protection of Personal Information Act 4 of 2013',['Handling of personal information.']],
+['Constitution of the Republic of South Africa, 1996',['s 12 freedom and security, s 14 privacy, s 35 rights of arrested, detained and accused persons.']]
+]]
+];

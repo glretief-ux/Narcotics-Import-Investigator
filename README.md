@@ -6,6 +6,7 @@ A guide and case tool for law enforcement officers investigating the illegal imp
 - Proof matrix for the elements of the offence
 - Statement writing rules, examples, builder and wording check
 - Exhibit register with chain of custody gap warnings and CSV export
+- South African legislation tab
 - Case timeline and templates
 - Byte, the built-in helper
 
