@@ -3,6 +3,7 @@ window.BYTE_CONFIG={name:'Narcotics Import Investigator',noun:'tool',
  note:'I\'m not a live AI. I answer from a built-in list of questions. Always follow your national law and your prosecutor.',
  starters:[['Where do I start?','where do i start'],['How do I write a statement?','statement'],['Chain of custody?','chain of custody'],['How do I prove knowledge?','prove knowledge'],['Court preparation?','court']],
  faqs:[
+ {k:['case law','cases','judgment','precedent','saflii','research'],a:'<p>The <b>Case law</b> tab has a search helper, key cases and a research method. Always read the full judgment.</p>',go:[{label:'Open case law',click:'#tab-law'}]},
  {k:['destruction','destroy','dispose','disposal','forfeit','forfeiture','incinerate'],a:'<p>The <b>Destruction</b> tab covers disposal authority, drugs, forfeiture, registers, certificates and a checklist.</p>',go:[{label:'Open destruction',click:'#tab-des'}]},
  {k:['interception','intercept','rica','phone records','wiretap','cell records'],a:'<p>The <b>Interception</b> tab covers RICA directions, archived data, evidence use and a checklist. Lawful authority comes first.</p>',go:[{label:'Open interception',click:'#tab-int'}]},
  {k:['controlled delivery','controlled deliveries','252a','undercover'],a:'<p>The <b>Controlled deliveries</b> tab covers local and international deliveries, legal basis, checklists and court issues. Written authority comes first.</p>',go:[{label:'Open controlled deliveries',click:'#tab-cd'}]},
